@@ -1,3 +1,10 @@
+> **Stav: pozastavený projekt** (rozhodnutí z auditu 26. 12. 2026).
+> MVP z dubna 2026 se aktivně nevyvíjí a repozitář se zatím nearchivuje.
+> Příbuzný prototyp MCText se neslučuje – posouzení je v
+> [docs/SDILENI-EDITORU-MCTEXT.md](docs/SDILENI-EDITORU-MCTEXT.md).
+> Měření on-device inference čeká na zařízení:
+> [docs/MERENI-ON-DEVICE.md](docs/MERENI-ON-DEVICE.md).
+
 # Producer.ai
 
 `Producer.ai` je úzké MVP pro úpravu českých rapových textů po řádcích.
